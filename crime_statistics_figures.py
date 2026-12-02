@@ -1,9 +1,3 @@
-"""Generate the five figures in the Bangladesh crime statistics assignment.
-
-Install: python -m pip install pandas openpyxl seaborn matplotlib
-Run: python crime_statistics_figures.py Crime_Statistics_2021-2026_Complete.xlsx
-"""
-
 import argparse
 import calendar
 from pathlib import Path
